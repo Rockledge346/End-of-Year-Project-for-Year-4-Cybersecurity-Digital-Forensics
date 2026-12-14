@@ -4,20 +4,20 @@
 #include <WiFi.h>
 #include <math.h>
 
-// BMP180 connections
+// BMP180 connection pins
 #define SDA_PIN 8
 #define SCL_PIN 9
 
-// Wi-Fi credentials
+// Wi-Fi credentials - THIS MUST BE CHANGED BEFORE INITIALISING
 const char* WIFI_SSID = "YOUR NETWORK NAME HERE";
 const char* WIFI_PASSWORD = "YOUR NETWORK PASSWORD HERE";
 
-// Raspberry Pi IP address - CHANGE THIS
+// Raspberry Pi IP address - CHANGE THIS AS WELL
 IPAddress piAddress(192, 168, ***, ***);
 
 const uint16_t SERVER_PORT = 5000;
 
-// Device identification
+// Device Identification
 const char* DEVICE_ID = "ESP32_S3";
 
 Adafruit_BMP085 bmp;
